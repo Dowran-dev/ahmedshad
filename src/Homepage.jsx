@@ -144,13 +144,13 @@ const Homepage = () => {
 
   const concerts = [
   {
-    city: "г Оренбург",
-    venue: "Inside bar",
-    date: "20 ноября 2026",
+    city: "г Дербент",
+    venue: "Эдем",
+    date: "24 декабря 2026",
     tickets: "В продаже",
     mood: "Сольный концерт",
     intickets: false,
-    url: "https://iframeab-pre11173.intickets.ru/seance/77667047/#abiframe",
+    url: "tel:+79273433619",
   },
 ];
 
@@ -162,8 +162,8 @@ const Homepage = () => {
     description:
       "Артист с ярким сценическим образом, который привносит в каждое выступление энергию и особую атмосферу",
     contact: {
-      representative: "Эльза",
-      phone: "+79177371791",
+      representative: "Альбина",
+      phone: "+79273433619",
       email: "a.elza1@mail.ru",
     },
   };
