@@ -84,25 +84,6 @@ const Footer = ({ artistInfo }) => {
             ))}
           </div>
         </div>
-
-        {/* Subscription Section */}
-        <div>
-          <h4 className="text-3xl font-bold text-white mb-8">Подписка</h4>
-          <form className="flex bg-white/5 rounded-full p-2">
-            <input
-              type="email"
-              placeholder="Ваш email"
-              className="w-full bg-transparent px-6 py-4 text-white placeholder-gray-500 focus:outline-none"
-            />
-            <motion.button
-              type="submit"
-              whileHover={{ scale: 1.1 }}
-              className="bg-red-600 text-white px-8 py-4 rounded-full"
-            >
-              →
-            </motion.button>
-          </form>
-        </div>
       </div>
     </footer>
   );
